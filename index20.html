@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineProfit | Aerial Cinematic Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent-color: #00f2ff;
+            --bg-dark: #050505;
+            --x-color: #ffffff; /* X(Twitter) 테마색 */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #111116 0%, #050505 100%);
+        }
+
+        header {
+            position: fixed;
+            top: 0; width: 100%;
+            padding: 30px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .logo-text {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            color: var(--accent-color);
+        }
+
+        .container { z-index: 2; }
+        
+        .main-logo {
+            width: 120px;
+            margin-bottom: 40px;
+            filter: drop-shadow(0 0 25px var(--accent-color));
+            animation: hoverEffect 4s ease-in-out infinite;
+        }
+
+        .title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4.5rem;
+            font-weight: 700;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            line-height: 1;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            color: #888;
+            max-width: 650px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .cta-group { display: flex; gap: 20px; justify-content: center; }
+
+        .btn {
+            padding: 20px 50px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Twitter(X) 버튼 스타일 */
+        .btn-x {
+            background: var(--x-color);
+            color: black;
+        }
+
+        .btn-moonshot {
+            border: 1px solid #333;
+            color: white;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+        }
+
+        @keyframes hoverEffect {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">CINEPROFIT</div>
+    </header>
+
+    <main class="hero">
+        <div class="container">
+            <img src="1000015285.png" alt="Logo" class="main-logo" onerror="this.style.display='none'">
+            <h1 class="title">SUPREMACY<br>IN FLIGHT</h1>
+            <p class="description">
+                Elevating the standard of high-speed aerial cinematography.<br>
+                Official gateway to CineProfit's next-gen flight visuals.
+            </p>
+            <div class="cta-group">
+                <a href="https://x.com/CineProfit" target="_blank" class="btn btn-x">FOLLOW ON X</a>
+                <a href="https://moonshot.money" target="_blank" class="btn btn-moonshot">BUY $BASED</a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
